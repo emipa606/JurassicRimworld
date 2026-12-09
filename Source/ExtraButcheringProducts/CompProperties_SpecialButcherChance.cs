@@ -11,16 +11,4 @@ public class CompProperties_SpecialButcherChance : CompProperties
     {
         compClass = typeof(CompSpecialButcherChance);
     }
-
-    public override IEnumerable<string> ConfigErrors(ThingDef parentDef)
-    {
-        foreach (var item in base.ConfigErrors(parentDef))
-        {
-            yield return item;
-        }
-
-        if (butcherProducts.NullOrEmpty())
-        {
-        }
-    }
 }

@@ -30,9 +30,9 @@ public sealed class ThingDefCountWithChanceClass
         }
         else
         {
-            DirectXmlCrossRefLoader.RegisterObjectWantsCrossRef(this, "thingDef", xmlRoot.FirstChild.InnerText);
-            count = (int)ParseHelper.FromString(xmlRoot.ChildNodes[1].InnerText, typeof(int));
-            chance = (float)ParseHelper.FromString(xmlRoot.ChildNodes[2].InnerText, typeof(float));
+            DirectXmlCrossRefLoader.RegisterObjectWantsCrossRef(this, "thingDef", xmlRoot.FirstChild?.InnerText);
+            count = (int)ParseHelper.FromString(xmlRoot.ChildNodes[1]?.InnerText, typeof(int));
+            chance = (float)ParseHelper.FromString(xmlRoot.ChildNodes[2]?.InnerText, typeof(float));
         }
     }
 }

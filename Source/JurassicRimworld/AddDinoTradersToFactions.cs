@@ -4,7 +4,7 @@ using Verse;
 namespace JurassicRimworld;
 
 [StaticConstructorOnStartup]
-public class AddDinoTradersToFactions
+public static class AddDinoTradersToFactions
 {
     static AddDinoTradersToFactions()
     {
